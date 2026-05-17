@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Concierge Skincare Cohort - Dr Charles Puza, MD</title>
+<meta name="description" content="The application-gated concierge tier hosted by Dr Charles Puza, MD. 6-10 verified clients per cycle, quarterly, application-gated, structured 90-day routine and skincare audit.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The Concierge Skincare Cohort - Dr Charles Puza, MD">
+<meta property="og:description" content="For the routine that has outgrown the shelf, and the consumer past the consult. Capped, application-gated, structured 90-day window.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/dr-charles-md-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af37;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,55,0.18);--border-strong:rgba(212,175,55,0.45);--accent-soft:rgba(212,175,55,0.08);--risk-red:#dc4040;--risk-soft:rgba(220,64,64,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.65;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,55,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,55,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.08;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 36px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,55,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center;line-height:1.12}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary);text-align:left}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  .risk-callout{margin:40px auto 0;padding:22px 24px;max-width:780px;background:var(--risk-soft);border-left:3px solid var(--risk-red);border-radius:2px;line-height:1.7}
+  .risk-callout .risk-label{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ff7a7a;margin-bottom:8px;font-weight:700}
+  .risk-callout p{color:#e2b5b5;font-size:14px;margin:0;line-height:1.7}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:780px;margin:14px auto 0;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="logo">The Concierge Skincare Cohort</div>
+    <a href="#enrol" class="nav-cta">Apply</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">The Concierge Skincare Cohort &middot; Hosted By Dr Charles Puza, MD</div>
+    <h1>For the routine that has outgrown the shelf, <em>and the consumer past the consult.</em></h1>
+    <p class="hero-sub">A capped application-gated cohort for the consumer whose routine, concerns, and credentials sit above the standard consult. Quarterly cycles. 6 to 10 verified clients per cycle. Structured 90-day window with MOMADerm in-person if NYC-available.</p>
+    <p class="hero-meta"><span>6-10 Client Cap</span>&middot;<span>Quarterly Cycles</span>&middot;<span>Application-Gated</span></p>
+
+    <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Who This Is For</div>
+    <h2 class="section-title">If the consult is the in-person door, <em>this is the structured cohort behind it.</em></h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="num">01</div>
+        <h3>The Past-The-Consult Client</h3>
+        <p>You have done the in-person consult at MOMADerm or an equivalent board-certified clinic. You are running a real routine. The next 90 days call for structured guidance on the routine and the broader skincare strategy, not a one-shot office visit.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">02</div>
+        <h3>The High-Credential Consumer</h3>
+        <p>Your routine has outgrown the shelf. The product collection is real. The concerns are specific. You want a board-certified dermatologist auditing the work over 90 days, not a 20-minute consult plus a paper handout.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">03</div>
+        <h3>The Audit-Led Consumer</h3>
+        <p>You follow the de-influencer content because the audit principle resonates. You want the same principle applied to your own routine, your own concerns, your own life. The cohort caps at 6-10 to keep the room small enough to be real.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">The Work</div>
+    <h2 class="section-title">Four modules. <em>90 days.</em></h2>
+    <p class="section-intro">Routine audit, structured discipline at scale, the MOMADerm in-person window for NYC-available clients, and the 90-day implementation runway after.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Module One &middot; Routine Audit</div>
+        <h3>Walk your current routine in the live group format.</h3>
+        <p class="outcome">By the end of week 1, your current routine is on the wall, the gaps are surfaced, and the revised routine is locked before any product changes ship.</p>
+        <p>Photographs of the current product shelf plus structured intake. The audit removes the products that fail the science filter, keeps the products that pass, and orders the routine the way the skin actually uses it. Educational scope, audit-led. Surfaced live in the group call so the room sees the gaps too.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Two &middot; Structured Discipline At Scale</div>
+        <h3>The cadence scaffolding behind routine adherence.</h3>
+        <p class="outcome">By the end of week 4, the cadence scaffolding is documented, tracked daily, and reviewed in the group call once a week.</p>
+        <p>How the routine adapts to seasonal shifts, travel, sensitivity windows, and concern flare-ups. The weekly review cadence that catches the routine slip before it shows up in the skin. This is not a product class, it is a routine-discipline class.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Three &middot; The MOMADerm In-Person Window</div>
+        <h3>The in-clinic component for NYC-available clients.</h3>
+        <p class="outcome">By the end of the in-person window, every NYC-available client has been seen at MOMADerm, debriefed in the room, and walked away with the routine refresh for the 90 days that follow.</p>
+        <p>For NYC-available clients: a scheduled in-person consult at MOMADerm. Routine review, structured exam, debrief in the cohort channel after. For non-NYC-available clients: the same cycle calendar minus the in-person day. The cycle does not require travel; it benefits from it.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Four &middot; 90-Day Runway</div>
+        <h3>The cadence that sits behind the in-person.</h3>
+        <p class="outcome">By the end of the 90 days, the routine log is filled daily, the weekly review is in the group call rhythm, and the cycle graduation criteria is met (routine adherence over a 60-day window, not photographic outcome).</p>
+        <p>Weekly group call cadence. Office-hours blocks twice a month for one-on-one questions. Private cohort channel for the 90 days. The routine log is the spine. The graduation criteria is routine adherence, measured over a 60-day window. The criteria is not "look X way after Y days." The criteria is the cadence log.</p>
+      </div>
+    </div>
+    <p class="work-note">Live group call once a week with Dr Puza. Two office-hours blocks per month for one-on-one questions. Private cohort channel for the 90 days. Audit templates, scaffolding worksheets, and the prep doc handed off as you complete each module.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">About Dr Puza</div>
+    <h2 class="section-title">The board-certified dermatologist behind Dr Charles MD, <em>the de-influencer position, and MOMADerm.</em></h2>
+    <div class="founder-block">
+      <div class="founder-text">
+        <div class="name-loc">Dr Charles Puza, MD &middot; Board-Certified Dermatologist &middot; Founder, MOMADerm</div>
+        <h3>About Dr Puza</h3>
+        <div class="key-quote">"Here is what most skincare advice gets wrong, <em>and here is what your routine actually needs.</em>"</div>
+        <p>Harvard undergraduate with honours. Duke Medical School. Internship at Memorial Sloan Kettering Cancer Center. Dermatology residency at the University of Texas, Dallas. Board-certified in medical and cosmetic dermatology. Founder of MOMADerm in NYC.</p>
+        <p class="key-statement">The cohort is the structured version of the audit principle that built the channel. The consult is the in-person door. The cohort is the 90 days behind the door.</p>
+        <ul>
+          <li>~829K Instagram followers (@drcharlesmd)</li>
+          <li>~1.8M TikTok followers (@drcharlesmd1)</li>
+          <li>2.4M plus cross-platform total</li>
+          <li>YouTube long-form skincare education library</li>
+          <li>Featured: CNN Underscored, Murad Wellconnected, Exponent Beauty Super Human</li>
+          <li>Wasserman speaker representation</li>
+        </ul>
+        <span class="trust-badge">Harvard plus Duke &middot; Board-Certified &middot; Founder, MOMADerm</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">A Note On Receipts</div>
+    <h2 class="section-title">The proof is in the routine log, <em>not the page.</em></h2>
+    <p class="section-intro">Below are placeholder receipts for the inaugural cohort cycle. Real cohort testimonials swap in after the first cycle completes. The deeper proof is observable: the 829K Instagram audience, the 1.8M TikTok audience, the long-form YouTube library, the board certification, and the de-influencer audit principle that built the channel.</p>
+    <div class="receipts-wall">
+      <div class="receipt">"The routine audit caught three products that had been on my shelf for two years doing nothing. Locked the revised routine in week one and held it through the next 60 days. The cohort channel kept the discipline visible."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+      <div class="receipt">"The in-person window at MOMADerm changed how I think about the routine. The audit principle made sense on the channel, but seeing it applied in the room is the piece I could not get from the long-form content alone."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+      <div class="receipt">"Past the standard consult tier. The 90-day runway is the part nobody publishes. Weekly review cadence plus routine log. The discipline finally compounded."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+    </div>
+    <p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the inaugural cycle completes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">FAQ</div>
+    <h2 class="section-title">Common questions, <em>before applying.</em></h2>
+    <div class="faq">
+      <div class="faq-item"><h3>How is this different from the standard MOMADerm consult?</h3><p>The MOMADerm consult is the in-person regulated-medical door. Booked through the MOMADerm front desk, accepts 200 plus insurance plans. The cohort is the structured 90-day audit cycle around the consult - capped, application-gated, weekly group call cadence plus office-hours blocks. The two are sequential, not competing. NYC-available cohort clients book the in-person window inside the cycle; non-NYC-available clients run the cycle minus the in-person day.</p></div>
+      <div class="faq-item"><h3>Is this telehealth diagnosis or a prescription service?</h3><p>No. The cohort is structured skincare audit and routine optimisation. Educational scope. It is not telehealth diagnosis, it is not a managed-prescription service, it is not regulated medical advice. The educational scope is routine discipline.</p></div>
+      <div class="faq-item"><h3>How fast will I see results?</h3><p>The cohort measures routine adherence, not photographic outcome on a calendar. The first measurable outcome is in week one - the revised routine locked off the audit. The 60-day routine-adherence window is the graduation criteria. Anyone who tells you a skin outcome on a calendar is selling you something else.</p></div>
+      <div class="faq-item"><h3>What is the time commitment?</h3><p>Weekly group call (60-75 minutes) for the 90-day runway. Twice-monthly office hours optional. Routine log is daily but lightweight (5-10 minutes per day). The MOMADerm in-person window is a half-day visit for NYC-available clients.</p></div>
+      <div class="faq-item"><h3>What is the investment?</h3><p>Premium pricing band, application-based, locked per cycle. The application surfaces the cycle pricing on submit. Hint range, not an invoice - the cohort is priced in a premium band consistent with the application-gated, capped, board-certified-MD format.</p></div>
+      <div class="faq-item"><h3>What if I have not done the MOMADerm consult before?</h3><p>You can still apply. The application asks the questions that calibrate the fit. The bar is: you are running a real routine, you have a written set of concerns today (even a thin one), and you are ready for the structured 90-day window plus the live group cadence.</p></div>
+      <div class="faq-item"><h3>What if I am too early?</h3><p>The application will route you back to the digital routine-audit tier, the MOMADerm consult, or the free de-influencer content nurture. The cohort is calibrated for the past-the-consult, high-credential, audit-led consumer. Too early is a real answer.</p></div>
+      <div class="faq-item"><h3>What if I am not based in NYC?</h3><p>The cycle runs structured-audit-only for non-NYC-available clients. The in-person window is the only NYC-bounded component. Everything else (the weekly group call, the office hours, the cohort channel, the routine log) runs remote. The cap and the 90-day window stay the same.</p></div>
+      <div class="faq-item"><h3>Refund policy?</h3><p>Refund policy locks per cycle. The application page surfaces the policy for the cycle you apply to. Travel costs for the NYC in-person window are not refundable.</p></div>
+      <div class="faq-item"><h3>Why do I have to apply?</h3<p>The cap is 6-10 clients per cycle. The application sizes the room, checks the fit, and surfaces the pricing for the cycle you apply to. Four minutes. Manual review on submit. Approval triggers the enrolment link.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container-narrow">
+    <div class="section-eyebrow">Enrol</div>
+    <h2 class="section-title">Apply to the next cohort.</h2>
+    <p class="section-intro">Four-minute application. Cohort cycles run quarterly and cap at 6-10 to keep the in-person window real.</p>
+    <div class="form-frame">
+      <h3>The Concierge Skincare Cohort &middot; Application</h3>
+      <p>Four minutes to fill in. Manual review within 48 hours.</p>
+      <p style="text-align:center;color:var(--text-muted);font-style:italic;font-size:13px;margin-top:8px">Application form locks with Dr Puza on day one of the install. Final Typeform embed lands here.</p>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted)">Or book a working session with Andrei (AG1) directly: <a href="https://calendly.com/ag-copy/call-with-andrei" style="color:var(--accent)">calendly.com/ag-copy/call-with-andrei</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="risk-callout">
+      <span class="risk-label">Regulated-Medical Disclaimer</span>
+      <p>Educational content only. Not regulated medical advice. Skincare and dermatological recommendations vary by patient. Consult a board-certified dermatologist in your jurisdiction.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container-narrow">
+    <div class="final-cta-section">
+      <h2>If the consult is the in-person door, <em>the cohort is the 90 days behind it.</em></h2>
+      <p>Application takes four minutes. After you submit, manual review runs within 48 hours. No setter calls. No back-and-forth. Approved applicants get the enrolment link direct.</p>
+      <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+      <p class="application-note">Four-minute form &middot; Manual review within 48 hours</p>
+      <p class="tagline">Routine audit. Structured discipline. The in-person window. 90-day runway.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="footer-meta">The Concierge Skincare Cohort &middot; Dr Charles Puza, MD &middot; 2026</p>
+    <p class="footer-disclaimer">Educational content only. Not regulated medical advice. Skincare and dermatological recommendations vary by patient. Consult a board-certified dermatologist in your jurisdiction. Sample landing page built by AG1 Consulting in AG1 brand colours. Brand colours and copy lock with Dr Puza on day one of the install.</p>
+  </div>
+</footer>
+
+</body>
+</html>
